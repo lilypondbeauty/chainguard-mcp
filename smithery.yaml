@@ -1,0 +1,4 @@
+runtime: remote
+remote:
+  url: https://api.trychartpulse.com/mcp
+  transport: streamable-http
